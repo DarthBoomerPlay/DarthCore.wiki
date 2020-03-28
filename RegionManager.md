@@ -1,5 +1,5 @@
 # RegionManager
-This utility allows you to work with a specific territory.
+This utility allows you to work with a specific territory.\
 Version support: 1.8 - 1.15.1
 
 ```java
