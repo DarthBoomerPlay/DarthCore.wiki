@@ -1,5 +1,5 @@
 # HologramManager
-This utility will help create holograms.
+This utility will help create holograms.\
 Version Support: 1.8 - 1.15.1
 
 ```java
