@@ -19,7 +19,8 @@
 > [HologramManager](https://github.com/DarthBoomerPlay/DarthCore/wiki/HologramManager)\
 > [MySQLManager](https://github.com/DarthBoomerPlay/DarthCore/wiki/--MySQLManager)\
 > [InventoryManager](https://github.com/DarthBoomerPlay/DarthCore/wiki/--InventoryManager)
-> [BungeeCord Messaging](https://github.com/DarthBoomerPlay/DarthCore/wiki/--MessagingManager)
+
+> [(BungeeCord)MessagingManager](https://github.com/DarthBoomerPlay/DarthCore/wiki/--MessagingManager)
 
 ## My Links:
 > Discord: **DarthBoomerPlay#6534**\
