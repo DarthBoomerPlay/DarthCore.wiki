@@ -1,5 +1,5 @@
 # BannerAPI
-This utility helps to work with players.
+This utility helps to work with banners.\
 Version Support: 1.8 - 1.15.1
 
 ```java
