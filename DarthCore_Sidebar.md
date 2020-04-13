@@ -9,7 +9,8 @@
 > [ProgressBar](https://github.com/DarthBoomerPlay/DarthCore/wiki/--ProgressBar)\
 > [ScoreboardUtils](https://github.com/DarthBoomerPlay/DarthCore/wiki/--Scoreboard(Sidebar)-Utils)\
 > [ItemUtils](https://github.com/DarthBoomerPlay/DarthCore/wiki/--ItemUtils)\
-> [DateUtils](https://github.com/DarthBoomerPlay/DarthCore/wiki/--DateUtils)
+> [DateUtils](https://github.com/DarthBoomerPlay/DarthCore/wiki/--DateUtils)\
+> [ConfigAPI](https://github.com/DarthBoomerPlay/DarthCore/wiki/--ConfigAPI)
 
 ## Managers
 > [SchedularManager](https://github.com/DarthBoomerPlay/DarthCore/wiki/--SchedularManager)\
