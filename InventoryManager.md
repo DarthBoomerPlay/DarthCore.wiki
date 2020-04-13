@@ -18,17 +18,7 @@ void openInventory(Player player) // open inventory to player
 void updateInventory(Player player) // update inventory
 
 //
-// Example to usage (1 method):
-//
-DCore.getInventoryManager().createInventory("testInventory", "Test Inventory", 3, inventory -> {
-      inventory.setItem(1, ItemUtil.getItemStack(Material.STONE), player -> {
-            player.sendMessage("Stone");
-      });
-      inventory.openInventory(player);
-});
-
-//
-// Example to usage (2 method, new class):
+// Example to usage:
 //
 public class testInventory extends DarthInventory {
 	public testInventory (Player p) {
